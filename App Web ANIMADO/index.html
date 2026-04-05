@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <!--ACTIVE importante depois pro javascript-->
+      <div class="item active" style="--background: #ea3d41">
+        <!--esses -- é como se fosse uma variavel, pra especificar algo exatamente dessa classe/item especifico-->
+        <div class="title">STRAWBERRY</div>
+        <img
+          src="./images/Morango-refrigerante-foregroundBlur.png"
+          class="fruit"
+        />
+        <img src="./images/Morango-refrigerante.png" class="refri" />
+      </div>
+
+      <div class="item" style="--background: #2d5643">
+        <div class="title">AVOCADO</div>
+        <img
+          src="./images/Abacate-refrigerante-foregroundBlur.png"
+          class="fruit"
+        />
+        <img src="./images/Abacate-refrigerante.png" class="refri" />
+      </div>
+
+      <div class="item" style="--background: #e7a043">
+        <div class="title">ORANGE</div>
+        <img
+          src="./images/Laranja-refrigerante-foregroundBlur.png"
+          class="fruit"
+        />
+        <img src="./images/Laranja-refrigerante.png" class="refri" />
+      </div>
+
+      <div class="arrow">
+        <button id="prev"><</button>
+        <button id="next">></button>
+      </div>
+    </main>
+  </body>
+  <script src="script.js"></script>
+</html>
